@@ -1,0 +1,24 @@
+{
+  "feature_cols": [
+    "temperature",
+    "solar_radiation",
+    "wind_speed",
+    "humidity",
+    "year",
+    "month",
+    "day",
+    "hour",
+    "dayofweek",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "performance": {
+    "MAE": 19.720829685709692,
+    "RMSE": 24.68385599086616,
+    "R2": 0.9918875497229843
+  },
+  "note": "Bundle contains only the RandomForest model object."
+}
